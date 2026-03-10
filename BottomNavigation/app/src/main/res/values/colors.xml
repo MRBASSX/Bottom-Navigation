@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#00BCD4</color>
+    <color name="red">#D04A4A</color>
+    <color name="green">#00FF00</color>
+    <color name="yellow">#FFFF00</color>
+    <color name="purple">#800080</color>
+    <color name="orange">#FF8000</color>
+    <color name="pink">#FFC0CB</color>
+    <color name="brown">#A52A2A</color>
+    <color name="gray">#808080</color>
+    <color name="light_gray">#D3D3D3</color>
+    <color name="dark_gray">#A9A9A9</color>
+    <color name="transparent">#00000000</color>
+    <color name="transparent_black">#80000000</color>
+<!-- add purple_500-->
+    <color name="purple_500">#6200EE</color>
+
+<!--    ADD my_light_primary-->
+    <color name="my_light_primary">#00BCD4</color>
+
+
+
+
+
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/app_bar_search"
+        android:icon="@drawable/ic_search_black_24dp"
+        android:title="Search"
+        app:actionViewClass="android.widget.SearchView"
+        app:showAsAction="always|collapseActionView" />
+    <item
+        android:id="@+id/artists_menu_id"
+        android:icon="@drawable/person_24dp_artist"
+        android:title="Artists"/>
+
+    <item
+        android:id="@+id/song_menu_id"
+        android:icon="@drawable/music_note_24dp_"
+        android:title="Songs"/>
+
+    <item
+        android:id="@+id/albums_menu_id"
+        android:icon="@drawable/album_24dp_"
+        android:title="Albums"/>
+
+</menu>
